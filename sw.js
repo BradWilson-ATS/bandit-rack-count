@@ -1,7 +1,7 @@
 // Bandit rack count — offline app shell cache.
 // Submissions are handled by the page itself (fetch + localStorage queue), not here —
 // this only makes sure the form opens with no signal at all.
-var CACHE = 'bandit-rack-count-v2';
+var CACHE = 'bandit-rack-count-v3';
 var SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function(event){
