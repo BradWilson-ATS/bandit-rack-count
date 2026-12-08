@@ -611,7 +611,9 @@ var LOCATIONS = [
     stagingShort: 'Bldg 5.5',
     kits: true,
     parts: [
-      {p:'900-5921-57', s:'10025007', a:'34934',   d:'ST235/80R16 10ply on 8-bolt white MOD',   per:16, kind:'rack', n:8, c:'red'},
+      /* TEMPORARY (Matt, 12/8): Bandit's end-of-year 200UC surge on 34934. Two spare racks added, 8 -> 10.
+         REVERT when the surge is over: n:10 back to n:8 here AND in the n8n Server Check MASTER, the same day. */
+      {p:'900-5921-57', s:'10025007', a:'34934',   d:'ST235/80R16 10ply on 8-bolt white MOD',   per:16, kind:'rack', n:10, c:'red'},
       {p:'900-5904-76', s:'10001537', a:'35968',   d:'235/75R17.5 on HD',                       per:16, kind:'rack', n:5, c:'yellow'},
       {p:'900-5908-39', s:'10001542', a:'35967',   d:'215/75R17.5 wheel & tire on HD',          per:16, kind:'rack', n:2, c:'blue'},
       /* Alma buys this one as two parts — tire 10305TR and wheel WHL165 — and assembles it.
